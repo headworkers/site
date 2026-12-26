@@ -3,30 +3,22 @@
     <title>Headworkers</title>
     <link href="https://headworkers.github.io/site/feed.xml" rel="self" />
     <link href="https://headworkers.github.io/site" />
-    <updated>2026-12-26T19:41:12+05:00</updated>
+    <updated>2026-12-26T19:52:57+05:00</updated>
     <author>
-        <name>Headworkers man</name>
+        <name>Andruha_wallas</name>
     </author>
     <id>https://headworkers.github.io/site</id>
 
     <entry>
-        <title>Headworkers</title>
+        <title>Вовка-рукожоп!</title>
         <author>
-            <name>Headworkers man</name>
+            <name>Andruha_wallas</name>
         </author>
         <link href="https://headworkers.github.io/site/headworkers/"/>
         <id>https://headworkers.github.io/site/headworkers/</id>
 
         <updated>2026-12-26T18:39:22+05:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    Вовка-рукожоп!
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <p>Вовка-рукожоп!</p>
-            ]]>
-        </content>
+            <summary></summary>
+        <content></content>
     </entry>
 </feed>

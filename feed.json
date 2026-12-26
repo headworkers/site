@@ -6,22 +6,20 @@
     "feed_url": "https://headworkers.github.io/site/feed.json",
     "user_comment": "",
     "author": {
-        "name": "Headworkers man"
+        "name": "Andruha_wallas"
     },
     "items": [
         {
             "id": "https://headworkers.github.io/site/headworkers/",
             "url": "https://headworkers.github.io/site/headworkers/",
-            "title": "Headworkers",
-            "summary": "Вовка-рукожоп!",
-            "content_html": "<p>Вовка-рукожоп!</p>",
+            "title": "Вовка-рукожоп!",
             "author": {
-                "name": "Headworkers man"
+                "name": "Andruha_wallas"
             },
             "tags": [
             ],
             "date_published": "2026-12-26T18:39:22+05:00",
-            "date_modified": "2026-12-26T19:41:12+05:00"
+            "date_modified": "2026-12-26T19:52:57+05:00"
         }
     ]
 }
